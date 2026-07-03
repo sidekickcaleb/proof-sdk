@@ -4,7 +4,7 @@ import { resolve } from 'path';
 export default defineConfig({
   root: 'src',
   publicDir: resolve(__dirname, 'public'),
-  base: './',  // Use relative paths for self-hosted embedding
+  base: '/',  // Use absolute paths so asset URLs resolve correctly in IIFE format
   build: {
     outDir: '../dist',
     emptyOutDir: true,

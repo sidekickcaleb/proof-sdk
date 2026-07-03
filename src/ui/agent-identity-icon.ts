@@ -51,14 +51,14 @@ const FACE_PALETTES: Record<AgentFaceVariant, AgentFacePalette> = {
 };
 
 const FACE_ASSET_URLS: Record<AgentFaceVariant, string> = {
-  blue: new URL('./assets/agent-icons/blue.png', import.meta.url).href,
-  lime: new URL('./assets/agent-icons/lime.png', import.meta.url).href,
-  mint: new URL('./assets/agent-icons/mint.png', import.meta.url).href,
-  orange: new URL('./assets/agent-icons/orange.png', import.meta.url).href,
-  pink: new URL('./assets/agent-icons/pink.png', import.meta.url).href,
-  purple: new URL('./assets/agent-icons/purple.png', import.meta.url).href,
-  red: new URL('./assets/agent-icons/red.png', import.meta.url).href,
-  yellow: new URL('./assets/agent-icons/yellow.png', import.meta.url).href,
+  blue: '/assets/agent-icons/blue.png',
+  lime: '/assets/agent-icons/lime.png',
+  mint: '/assets/agent-icons/mint.png',
+  orange: '/assets/agent-icons/orange.png',
+  pink: '/assets/agent-icons/pink.png',
+  purple: '/assets/agent-icons/purple.png',
+  red: '/assets/agent-icons/red.png',
+  yellow: '/assets/agent-icons/yellow.png',
 };
 
 const runtimeAgentFaceAssignments = new Map<string, AgentFaceVariant>();
